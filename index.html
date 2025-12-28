@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Swetha Thanigaivelu | Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f4f6f8;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Animations */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes slideDown {
+      from { opacity: 0; transform: translateY(-40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    header {
+      background: linear-gradient(120deg, #1f2937, #111827);
+      color: white;
+      padding: 90px 20px;
+      text-align: center;
+      animation: slideDown 1s ease;
+    }
+
+    header h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 18px;
+      opacity: 0.9;
+    }
+
+    nav {
+      background: #111827;
+      padding: 12px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav a {
+      color: #e5e7eb;
+      margin: 0 16px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #ffffff;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 40px auto;
+      background: white;
+      padding: 40px;
+      border-radius: 14px;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.05);
+      animation: fadeUp 1s ease;
+    }
+
+    section h2 {
+      font-size: 28px;
+      margin-bottom: 20px;
+      color: #1f2937;
+      border-bottom: 3px solid #e5e7eb;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 25px;
+    }
+
+    .card {
+      background: #f9fafb;
+      padding: 25px;
+      border-radius: 12px;
+      border-left: 5px solid #1f2937;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.1);
+    }
+
+    ul {
+      margin-left: 20px;
+      margin-top: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #111827;
+      color: #e5e7eb;
+      margin-top: 50px;
+    }
+
+    .contact p {
+      margin: 10px 0;
+    }
+
+    .contact a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+
+    @media(max-width: 600px) {
+      header h1 {
+        font-size: 32px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Swetha Thanigaivelu</h1>
+  <p>MBA Student | Finance & Marketing | Business Communication</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#experience">Experience</a>
+  <a href="#education">Education</a>
+  <a href="#portfolio">Portfolio</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I am an MBA student specializing in Finance and Marketing at Avinashilingam University.
+    I bring a calm, structured, and thoughtful approach to work, combining analytical reasoning
+    with strong communication and creative clarity.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Skills & Expertise</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Core Skills</h3>
+      <ul>
+        <li>Financial reasoning & analysis</li>
+        <li>Market understanding</li>
+        <li>Strategic thinking</li>
+        <li>Business communication</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Technical Skills</h3>
+      <ul>
+        <li>MS Excel (with AI), Word, PowerPoint</li>
+        <li>Google Workspace</li>
+        <li>HubSpot CRM (Basics)</li>
+        <li>Apollo.io, Tally Prime</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Creative Skills</h3>
+      <ul>
+        <li>Content writing & storytelling</li>
+        <li>Canva design</li>
+        <li>Social media planning</li>
+        <li>Email & presentation writing</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+
+  <div class="card">
+    <strong>Freelance Content Writer (2025 – Present)</strong>
+    <ul>
+      <li>Created captions, micro-stories, and social content</li>
+      <li>Designed visuals using Canva</li>
+    </ul>
+  </div>
+
+  <div class="card" style="margin-top:20px;">
+    <strong>Lead Generation Specialist – Codingmart Technologies</strong>
+    <ul>
+      <li>Lead research & qualification</li>
+      <li>Email outreach & CRM management</li>
+    </ul>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education & Certifications</h2>
+  <ul>
+    <li><strong>MBA (Finance & Marketing)</strong> – Avinashilingam University (2025–2027)</li>
+    <li><strong>B.Com</strong> – KPR College (2022–2025)</li>
+    <li>Excel with AI</li>
+    <li>Fundamentals of Digital Marketing – Google</li>
+    <li>Generative AI – LinkedIn Learning</li>
+    <li>Data Analytics Virtual Internship – Accenture</li>
+    <li>Business Communication – HP Life</li>
+    <li>Soft Skills & Personality – NPTEL</li>
+  </ul>
+</section>
+
+<section id="portfolio">
+  <h2>Portfolio</h2>
+  <p>
+    My portfolio includes content writing samples, social media creatives,
+    academic research projects, and marketing support work.
+  </p>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <p>Email: <a href="mailto:swethathanigaivelu@gmail.com">swethathanigaivelu@gmail.com</a></p>
+  <p>Phone: 9345325665</p>
+  <p>Location: Coimbatore, Tamil Nadu</p>
+  <p>LinkedIn: <a href="https://www.linkedin.com/in/swetha-thanigaivelu" target="_blank">View Profile</a></p>
+</section>
+
+<footer>
+  <p>© 2025 Swetha Thanigaivelu</p>
+</footer>
+
+</body>
+</html>
